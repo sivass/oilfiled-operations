@@ -1,0 +1,12 @@
+export interface AuthCredentials {
+  email: string
+  password: string
+}
+
+export interface RegisterUserPayload {
+  name: string
+  email: string
+  password: string
+  role: string
+}
+

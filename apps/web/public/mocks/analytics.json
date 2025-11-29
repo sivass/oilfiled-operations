@@ -1,0 +1,16 @@
+{
+  "wellStatus": [
+    { "status": "active", "count": 42 },
+    { "status": "maintenance", "count": 6 },
+    { "status": "offline", "count": 3 }
+  ],
+  "productionTrend": [
+    { "date": "2025-11-24", "barrels": 520 },
+    { "date": "2025-11-25", "barrels": 545 },
+    { "date": "2025-11-26", "barrels": 560 },
+    { "date": "2025-11-27", "barrels": 580 },
+    { "date": "2025-11-28", "barrels": 575 }
+  ],
+  "lastUpdated": "2025-11-28T12:00:00Z"
+}
+

@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "ESNext",
+    "moduleResolution": "node",
+    "jsx": "react-jsx",
+    "types": ["jest", "node"],
+    "verbatimModuleSyntax": false,
+    "esModuleInterop": true,
+    "erasableSyntaxOnly": false
+  },
+  "include": ["src", "jest.setup.ts"]
+}
+
