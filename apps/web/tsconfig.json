@@ -1,33 +1,27 @@
 {
   "compilerOptions": {
-    "target": "ES2022",
-    "useDefineForClassFields": true,
-    "module": "ESNext",
-    "lib": ["ES2022", "DOM", "DOM.Iterable"],
-    "types": ["vite/client"],
-    "skipLibCheck": true,
+    // ⚙️ General & Module Options
+    "target": "ES2020", // Target the ECMAScript 2020 version
+    "useDefineForClassFields": true, // Standardize class field definitions
+    "lib": ["ES2020", "DOM", "DOM.Iterable"], // Include standard libraries for the environment
+    "module": "ESNext", // Use modern ES module system
+    "skipLibCheck": true, // Speeds up compilation by skipping type checks on declaration files
 
-    /* Bundler mode */
-    "moduleResolution": "bundler",
+    // 📦 Module Resolution
+    "moduleResolution": "bundler", // Use Vite's recommended module resolution strategy
     "allowImportingTsExtensions": true,
-    "verbatimModuleSyntax": true,
-    "moduleDetection": "force",
-    "noEmit": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true, // Ensures all files can be compiled as separate modules (Vite requirement)
+    "noEmit": true, // Prevents TypeScript from outputting files (Vite/Rollup handles this)
+    "jsx": "react-jsx", // Correctly handle React JSX syntax
 
-    /* Linting */
-    "strict": true,
-    "noUnusedLocals": true,
-    "noUnusedParameters": true,
-    "erasableSyntaxOnly": true,
-    "noFallthroughCasesInSwitch": true,
-    "noUncheckedSideEffectImports": true,
-    "jsx": "react-jsx",
-    "ignoreDeprecations": "6.0",
-    "baseUrl": "./",
-    "paths": {
-      "@/*": ["src/*"]
-    },
-    "resolveJsonModule": true
+    // 🧠 Type Checking
+    "strict": true, // Enable all strict type-checking options
+    "noUnusedLocals": true, // Report errors on unused local variables
+    "noUnusedParameters": true, // Report errors on unused parameters
+    "noFallthroughCasesInSwitch": true // Ensures every switch case has a break/return
+
   },
-  "include": ["src"]
+  "include": ["src"], // Only include the source directory
+  "references": [{ "path": "./tsconfig.node.json" }] // Reference the configuration for Vite/Node environment
 }

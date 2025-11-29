@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    // ⚙️ General & Module Options for Node
+    "composite": true, // Allows project references
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.node.tsbuildinfo",
+    "skipLibCheck": true,
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "allowSyntheticDefaultImports": true, // Allows default imports from modules with no default export
+    "strict": true,
+
+    // 📦 Module Resolution
+    "target": "ES2020" // Use modern target
+
+  },
+  "include": ["vite.config.ts"] // Only include the Vite config file
+}
